@@ -1,0 +1,6 @@
+@WorstApiEver_HostAddress = http://localhost:5127
+
+GET {{WorstApiEver_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
